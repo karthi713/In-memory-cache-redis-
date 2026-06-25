@@ -138,10 +138,8 @@ Run tests with:
 - [ ] Performance optimizations and benchmarking
 - [ ] Thread-safe operations with locking mechanisms
 
-## License
 
-[Specify your license here]
 
 ## Author
 
-[Your name/organization]
+[KARTHI S/CIT COIMBATORE]
